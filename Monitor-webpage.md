@@ -37,7 +37,7 @@ The **settings page** is simply a page for **modifying ```settings.json```** val
 - **Ip adress** contains the address of Gama Server (ipv4 format of 'localhost' if Gama Server and the middleware are running on the same device)
 
 > [!TIP]  
-> You shoud run **Gama Server** and **Gama Server Middleware** on the **same device**, and use if you want the monitor webpage on a **different device** in the **same sub-network**. In that case, Ip address would contain **'localhost'**.
+> You shoud run **Gama Server** and **Gama Server Middleware** on the **same device**, and use (if you want) the monitor webpage on a **different device** in the **same sub-network**. In that case, Ip address would contain **'localhost'**.
 
 - **Websocket port** contains the port of Gama Server.
 
@@ -51,6 +51,25 @@ The **settings page** is simply a page for **modifying ```settings.json```** val
 > I **recommend** putting all GAML models in the **```models``` folder**.
 
 - **Experiment name** contains the name of the **experiment** of you model you want to **load**.
+
+## Settings for players
+
+- **Websocket port** is the port **the middleware will use** to open a **Websocket Server** for **listening and managing player** connections. You can choose any port you want, but remember that you will have to notice it in the code of the player program.
+
+- **Web interface** is a **checkbox** you can select if you want an **HTML page for the players**. In this case, you'll be able to access this page by connecting via **HTTP** to the **ip_adress_gama_server_middleware:app_port/player page**. In the **default case**, this will be **localhost:8000/player**.
+
+- **HTML File** is the file you want to load when someone will go to the **page ip_adress_gama_server_middleware:app_port/player page**. **Web interface checkbox** must be **true** if you want to use this variable.
+
+> [!TIP]
+> The two last variable would be **useful** if you want to create you own game using a **HTML file** for player interface.
+
+## Settings for monitor
+
+- **Monitor websocket port** is the port for the monitor. I has **no effects** on the operation. You just should **change it** if the **port** is **in conflict** with another program.
+
+- **App port** is the **HTTP port** for getting the monitor webpage. You can also get the player webpage if Player Web interface is checked. **By default, the port is 8000**.
+
+
 
 
 
