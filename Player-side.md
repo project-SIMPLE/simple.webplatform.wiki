@@ -17,7 +17,7 @@
 
 - The player is **now connected** and will **appear in orange** the monitor webpage section Players. Please see 'Monitor webpage' to understand the **color** given.
 
-# Messages reception
+# Message reception
 
 When the player is **connected**, it would receive **2 types** of messages:
 ## Json State
