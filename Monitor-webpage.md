@@ -12,7 +12,7 @@ The monitor webpage has 2 pages:
 This page is divided into two sections: the Gama Server section and the Players section.
 
 - The Gama Server section contains all information and actions relating to Gama Server control. 
-   - You can first connect to it, if you haven't already done so, by clicking on ``Try Connection''.
+   - You can first connect to it, if you haven't already done so, by clicking on ```Try Connection```.
    - The page includes information on the status of the simulation.
    - It also includes buttons for launching and monitoring a simulation.
 To change the GAML file to be loaded for simulation, go to the Settings page.
