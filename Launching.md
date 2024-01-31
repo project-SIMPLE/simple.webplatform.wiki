@@ -4,9 +4,9 @@ After installation, if the ```node``` command is not recognized in your environm
 
 Cette étape n'est à réaliser qu'une seule fois lors de la première installations. Après cette étape, vous pouvez lancer le Middleware.
 
-Afin de lancer le middleware: 
-- Si vous utilisez Windows: exécutez ```start.bat```, located in the project root directory
-- Si vous utilisez MacOS: exécuter ```start.sh```, located in the project root directory
+To start the middleware : 
+- If you're using Windows: run ``start.bat``, located in the project root directory.
+- If you're using MacOS: run ``start.sh``, located in the project root directory.
 
 When the middleware is launched, it opens several Internet ports. If these ports are already occupied by another program, you'll see this in the console. To remedy this problem, you need to change the ports used in ```settings.json```, and in particular change the problematic port.
 
