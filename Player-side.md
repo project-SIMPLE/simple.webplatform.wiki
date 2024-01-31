@@ -17,3 +17,7 @@ The player's connection protocol is as follows.
 
 - The player is now connected and will appear in orange the monitor webpage section Players. Please see 'Monitor webpage' to understand the color given.
 
+# Messages reception
+
+When the player is connected, it would receive 2 types of messages:
+- JSON State. It is a JSON of the following form: 
