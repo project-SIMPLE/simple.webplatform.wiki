@@ -3,7 +3,7 @@ Once you've launched the program, you can access **the monitor** page by connect
 > [!NOTE]  
 > ```app_port``` depends on the port you enter in ```settings.json```.
 
-The **monitor webpage** has 2 pages:
+The **monitor webpage** has 2 main pages:
 - A main page called **Monitor**
 - A settings page called **Settings**
 
@@ -68,6 +68,8 @@ The **settings page** is simply a page for **modifying ```settings.json```** val
 - **Monitor websocket port** is the port for the monitor. I has **no effects** on the operation. You just should **change it** if the **port** is **in conflict** with another program.
 
 - **App port** is the **HTTP port** for getting the monitor webpage. You can also get the player webpage if Player Web interface is checked. **By default, the port is 8000**.
+
+Last but not least, by clicking on 'Help', you will be redirected to this wiki page.
 
 
 
