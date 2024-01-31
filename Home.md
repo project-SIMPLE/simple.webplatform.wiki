@@ -2,21 +2,22 @@
 
 ## Introduction to Gama & Gama Server
 
-- Gama is an agent-based modeling software. It uses a special programming language called GAML to describe simulation sequences.
-- Gama Server is a server that can launch and run simulations using a web client connecting via Websocket.
-- Gama Server Middleware is able to manage external connections to Gama and to connect to a Gama simulation using Gama Server. 
+- **Gama** is an **agent-based modeling** software. It uses a special programming language called **GAML** to describe simulation sequences.
+- **Gama Server** is a **server** that can launch and run simulations using a web client connecting via **Websocket**.
+- **Gama Server Middleware** is able to manage external connections to **Gama** and to connect to a **Gama simulation** using **Gama Server**. 
 
-Before going any further, you should familiarize yourself with Gama and Gama Server in particular.
-
-For more information on Gama: Please see the platform [https://gama-platform.org/](https://gama-platform.org/)
-
-For more informations on Gama Server: Please see the platform [https://gama-platform.org/wiki/HeadlessServer](https://gama-platform.org/wiki/HeadlessServer)
+> [!TIP]
+> Before going any further, you should familiarize yourself with **Gama** and **Gama Server** in particular.
+>
+>For more information on **Gama**: Please see the platform [https://gama-platform.org/](https://gama-platform.org/)
+>
+>For more informations on **Gama Server**: Please see the platform [https://gama-platform.org/wiki/HeadlessServer](https://gama-platform.org/wiki/HeadlessServer)
 
 ## Introduction to Gama Server Middleware
 
-The overall principle is as follows: Gama Server Middleware connects to Gama Server and acts as its controller. It can load simulations, start and stop them, as well as send requests to provide information to the simulation.
+The overall principle is as follows: Gama Server Middleware connects to Gama Server and acts as its **controller**. It can load **simulations**, start and stop them, as well as send requests to provide information to the simulation.
 
-On the other hand, Gama Server Middleware creates a Websocket server where clients (players) can connect and access the simulation.
+On the other hand, Gama Server Middleware creates a **Websocket server** where clients (players) can connect and access the simulation.
 
 
 
