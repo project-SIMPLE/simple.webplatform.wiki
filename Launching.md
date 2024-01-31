@@ -2,7 +2,7 @@ First and foremost, Gama Server Middleware based on Node.js technology. It is im
 
 After installation, if the ```node``` command is not recognized in your environment variables, please run the commands below in the node.js console.
 
-Cette étape n'est à réaliser qu'une seule fois lors de la première installations. Après cette étape, vous pouvez lancer le Middleware.
+This step only needs to be carried out once during the first installation. After this step, you can launch the Middleware.
 
 To start the middleware : 
 - If you're using Windows: run ``start.bat``, located in the project root directory.
