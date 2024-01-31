@@ -1,0 +1,1 @@
+Gama Server Middleware was developed by Léon Sillano - ACROSS Lab - IRD. It is as freely available as Gama.
