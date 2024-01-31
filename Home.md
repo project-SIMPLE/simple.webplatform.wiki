@@ -1,6 +1,6 @@
 **Gama Server Middleware is a tool made for creating multiplayer games using Gama.** It requires the parallel use of Gama Server in order to function. So it's best to first understand what Gama is.
 
-## Introduction about Gama & Gama Server
+## Introduction to Gama & Gama Server
 
 - Gama is an agent-based modeling software. It uses a special programming language called GAML to describe simulation sequences.
 - Gama Server is a server that can launch and run simulations using a web client connecting via Websocket.
