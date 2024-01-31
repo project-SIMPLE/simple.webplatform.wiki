@@ -1,7 +1,7 @@
 Once you've launched the program, you can access **the monitor** page by connecting to ```localhost:app_port```. 
 
 > [!NOTE]  
-> ```app_port``` depends on the port you enter in ```settings.json```.
+> ```app_port``` depends on the port you enter in ```settings.json```. By **default**, it's **8000**. In the default case, The web link would be **```localhost:8000```**.
 
 The **monitor webpage** has 2 main pages:
 - A main page called **Monitor**
