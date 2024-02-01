@@ -6,6 +6,8 @@
 
 This step only needs to be carried out once during the first installation. After this step, you can **launch the Middleware.**
 
+There are two comonents to launch: Gama Server and Gama Server Middleware
+
 # Launching Gama Server Middleware
 
 - **To start the middleware:**
@@ -15,6 +17,7 @@ This step only needs to be carried out once during the first installation. After
 
    - If you're using **MacOS**: run ``start.sh``, located in the project root directory.
 
+This execution also open a webpage [localhost:app_port/monitor](http:localhost:8000/monitor). If there is no display, please refresh this page. ``àpp_port``` is by defalut **8000**.
 
 > [!CAUTION]
 > When the middleware is launched, it opens several **internet ports**. If these ports are **already occupied** by another program, you'll see this in the console. To remedy this problem, you need to **change the ports** used in ```settings.json```, and in particular change the problematic port.
@@ -22,4 +25,16 @@ This step only needs to be carried out once during the first installation. After
 
 > [!TIP]
 > In general, I suggest you take a look at **```settings.json```** to understand the **global variables** used by the middleware.
+
+# Launching Gama Server
+
+You will also need to load Gama Server:
+- If you have a recent version of Gama wich includes Gama Server GUI (GAMA 1.9.4+), you only need to launch GAMA
+- If you have an older version of GAMA, you will need to launch Gama Server. For more information see this [documentation](https://gama-platform.org/wiki/HeadlessServer).
+
+> [!NOTE]
+> To install Gama Server, go to [Gama Platform](https://gama-platform.org/download)
+
+**You can start Gama before or after the middleware**
+
 
