@@ -1,6 +1,20 @@
 **Gama Server Middleware is a tool made for creating multiplayer games using Gama.** It requires the parallel use of Gama Server in order to function. So it's best to first understand what Gama is.
 
-## Introduction to Gama & Gama Server
+# Table of contents
+
+* [Home][home]
+* [Launching][launching]
+* [Monitor webpage][monitorwebpage]
+* [Player side][playerside]
+* [Gama side][gamaside]
+
+[home]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki
+[launching]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Launching
+[monitorwebpage]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Monitor-webpage
+[playerside]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Player-side
+[gamaside]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Gama-side
+
+# Introduction to Gama & Gama Server
 
 - **Gama** is an **agent-based modeling** software. It uses a special programming language called **GAML** to describe simulation sequences.
 - **Gama Server** is a **server** that can launch and run simulations using a web client connecting via **Websocket**.
@@ -13,7 +27,7 @@
 >
 >For more informations on **Gama Server**: Please see the platform [https://gama-platform.org/wiki/HeadlessServer](https://gama-platform.org/wiki/HeadlessServer)
 
-## Introduction to Gama Server Middleware
+# Introduction to Gama Server Middleware
 
 The overall principle is as follows: Gama Server Middleware connects to Gama Server and acts as its **controller**. It can load **simulations**, start and stop them, as well as send requests to provide information to the simulation.
 
