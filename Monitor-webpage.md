@@ -73,29 +73,29 @@ Last but not least, by clicking on 'Help', you will be redirected to this wiki p
 
 # Page description
 
-In this section, I present you every buttons and informationdisplayed on the Monitor Page.
+In this section, I present you every **buttons** and **information** displayed on the **Monitor Page**.
 
 ![Monitor Page description](https://github.com/project-SIMPLE/GamaServerMiddleware/assets/104212258/3ed45bb7-ba85-4446-b999-2157d486dd6c)
 
-1. Button to access to the monitor page
-2. Button to access to the settings page
-3. Button to access to the Wiki page
-4. Button to try the connection with gama server
-5. Information about the connection status with Gama Server. If it's not connected, try to fix the problem by checking that Gama Server is launched, and to report the port used by Gama Server in the settings page. Then, click on 'Try Connection'
-6. Information about the simulation status
-7. Button to launch the simulation (check that the model is the one you want to load in Settings Page)
-8. Button to start the simulation
-9. Button to pause the simulation
-10. Button to stop the simulation
+1. Button to access to the **monitor page**
+2. Button to access to the **settings page**
+3. Button to access to the **Wiki page**
+4. Button to **try the connection** with **gama server**
+5. Information about the **connection status** with Gama Server. If it's **not connected**, try to **fix** the problem by checking that Gama Server is **launched**, and to **report the port** used by **Gama Server** in the **settings page**. Then, click on **'Try Connection'**
+6. Information about the **simulation status**
+7. Button to **launch** the simulation (check that the model is the one you want to load in Settings Page)
+8. Button to **start** the simulation
+9. Button to **pause** the simulation
+10. Button to **stop** the simulation
 11. Nothing ;)
-12. Button to add to Gama every players that are connected to the middleware. Every players in orange will be in green after this operation.
-13. Button to remove from the simulation every players. Everey player in green will be in orange after this operation.
-14. Button to clean every players that are disconnected from the middleware and not in the game. Every player in red and status=Not in game will disappear from the display after this operation.
-15. Button to add the current player to the simulation
-16. Button to remove the current player from the simulation
-17. Information about the id of the player. The id is given by the player during the first connection.
-18. Information about the status of the player to Gama. In game means that the player is in the simulation.
-19. Infomation about the date of connection. 
+12. Button to **add** to Gama **every players** that are **connected** to the middleware. Every players in **orange** will be in **green** after this operation.
+13. Button to **remove** from the simulation every players. Everey player in **green** will be in **orange** after this operation.
+14. Button to **clean** every players that are **disconnected** from the middleware and **not in the game**. Every player in **red and status=Not in game** will disappear from the display after this operation.
+15. Button to **add** the current player to the **simulation**
+16. Button to **remove** the current player from the **simulation**
+17. Information about the **id** of the player. The **id** is **given** by the player during the **first connection**.
+18. Information about the **status** of the **player** to Gama. In game means that the player **is in the simulation**.
+19. Infomation about the **date** of connection. 
 
 
 
