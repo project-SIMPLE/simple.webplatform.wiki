@@ -35,7 +35,7 @@ It is a **JSON** about the **state of the player** for the middleware. It has th
 
 - ```connected``` is ```true``` if the player is **correcly connected** to Gama. 
 - ```in_game``` is ```true``` if the player **is in the simulation**.
-- ```date_connection``` is just the **hour** of the connection in '%HH:%mm' format.
+- ```date_connection``` is just the **hour** of the connection in 'HH:mm' format.
 - ```id_player``` is the **id** the player gave in the connection message
 
 ## Json Output
