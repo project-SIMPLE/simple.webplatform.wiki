@@ -17,7 +17,7 @@ There are two comonents to launch: Gama Server and Gama Server Middleware
 
    - If you're using **MacOS**: run ``start.sh``, located in the project root directory.
 
-This execution also open a webpage [localhost:app_port/monitor](http:localhost:8000/monitor). If there is no display, please refresh this page. ``àpp_port``` is by defalut **8000**.
+This execution also open a webpage [localhost:app_port/monitor](http:localhost:8000/monitor). If there is no display, please refresh this page. ```app_port``` is by defalut **8000**.
 
 > [!CAUTION]
 > When the middleware is launched, it opens several **internet ports**. If these ports are **already occupied** by another program, you'll see this in the console. To remedy this problem, you need to **change the ports** used in ```settings.json```, and in particular change the problematic port.
