@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [Home][home]
 * [Launching][launching]
 * [Monitor webpage][monitorwebpage]
