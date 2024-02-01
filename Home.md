@@ -19,6 +19,7 @@ The overall principle is as follows: Gama Server Middleware connects to Gama Ser
 
 On the other hand, Gama Server Middleware creates a **Websocket server** where clients (players) can connect and access the simulation.
 
+![Gama Server Middleware](https://github.com/project-SIMPLE/GamaServerMiddleware/assets/104212258/0537f360-0c30-41b4-9b96-74e85d6ae5c2)
 
-![Gama Server Middleware](https://github.com/project-SIMPLE/GamaServerMiddleware/assets/104212258/e8eadf80-d55f-466b-b9d8-422872a079fe)
+
 
