@@ -6,7 +6,7 @@
 * [Monitor webpage][monitorwebpage]
 * [Player side][playerside]
 * [Gama side][gamaside]
-* [Code explaination] [codeexplaination]
+* [Code explaination][codeexplaination]
 
 [home]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki
 [launching]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Launching
