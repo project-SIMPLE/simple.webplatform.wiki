@@ -4,7 +4,7 @@
 
 # Internet ports
 
-- ***Application port*** is the HTTP web interface of the server. If you change this port, you have to go the the webpage [localhost:your_new_port/](http:localhost:app_port/).
+- ***Application port*** is the HTTP web interface of the server. If you change this port, you have to go the the webpage [localhost:app_port/](http:localhost:8000/).
 - ***Monitor websocket port*** can be changed freely without any consequences for the use. I gave the possibility to change it if there is a concurrency.
 - ***GAMA Server websocket port*** must be the same as the port used by Gama Server. You will be able to see which one in used in the setting page of GAMA.
 - ***Player websocket port*** is the port where player will connect.
