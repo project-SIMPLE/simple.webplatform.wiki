@@ -17,6 +17,11 @@
 
 - The player is **now connected** and will **appear in orange** the monitor webpage section Players. Please see 'Monitor webpage' to understand the **color** given.
 
+- To **disconnect properly** the player. You can send:
+  ```
+  {type: "disconnect_properly"}
+  ```
+  this message would **allow** the **middleware** to **remove** that player from **the simulation** if he's already in the simulation.
 # Message reception
 
 When the player is **connected**, it would receive **2 types** of messages:
@@ -91,3 +96,4 @@ A new feature is **'Ask'** Command. This avoids compilation of expression, that 
 
 > [!NOTE]
 > For more informations about **'Ask' command**, please see the **Gama documentation**.
+
