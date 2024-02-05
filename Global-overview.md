@@ -9,6 +9,9 @@
 - ***GAMA Server websocket port*** must be the same as the port used by Gama Server. You will be able to see which one in used in the setting page of GAMA.
 - ***Player websocket port*** is the port where player will connect.
 
+> [!NOTE]
+> All of these **ports** are **editable** in **```settings.json```** or in the **settings webpage**.
+
 # Code explaination
 
 This program comprises several classes that are instantiated only once. When the program is launched, index.js is executed and creates a Controller instance described in controller.js. It is this controller that will instantiate all the other components, which are each of the classes.
