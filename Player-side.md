@@ -21,7 +21,7 @@
 
 When the player is **connected**, it would receive **2 types** of messages:
 - Json State
-- Json Settings
+- Json Output
 
 In this part, I will explain you what are these messages.
 
