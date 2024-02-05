@@ -4,7 +4,7 @@
 - First, the player **connects** via websocket to the **player_ws_port address**.
 - In order to **authenticate**, he must send a **websocket message** of the form:
   ```
-  {type:"connection", id:your_id, set_heartbeat:true or false}
+  {type:"connection", id:your_id [String], set_heartbeat: [bool]}
   ```
   ```your_id```contains the **id** of the player. You can choose every string you want. I advise the use of **UUID**.
 
