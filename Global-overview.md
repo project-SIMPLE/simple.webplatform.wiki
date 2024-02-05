@@ -27,3 +27,8 @@ This program comprises several classes that are instantiated only once. When the
 > To go further with **websocket clients** (to understand ```gama_connector.js```), see [MDN Doc for ws clients](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications)
 >
 > To go further with **websocket server** (to understand ```player_server.js``` and ```monitor_server.js```), see [MDN Doc for ws server](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers)
+
+Here you can see a **pseudo-UML** **diagram** explaining more specifically the **structure** of the code.
+
+![Gama Server Middleware pseudo-UML](https://github.com/project-SIMPLE/GamaServerMiddleware/assets/104212258/5180fbba-abf8-4771-a1ff-5af7981ed8e7)
+
