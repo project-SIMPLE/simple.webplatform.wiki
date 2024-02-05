@@ -16,6 +16,7 @@
 
 This program comprises several classes that are instantiated only once. When the program is launched, index.js is executed and creates a Controller instance described in controller.js. It is this controller that will instantiate all the other components, which are each of the classes.
 
+- **Controller**: **Main class** of the project. It is instanciated by ```index.js```and **launches every following components** (it instanciates one object of each classes). It also **spreads internal communications** of each components using **interface methods**.
 - **Model**: It contains all the **global variables** of the program. The status of Gama Server, of the Players and the settings variables.
 - **Gama Connector**: this class opens a **websocket client** and **handle connection** with **Gama Server**. It handles **reception** and **sending** of messages to it.
 - **Player Server**: this class creates a **websocket server** that manage **players connetions**
