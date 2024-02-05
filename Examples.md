@@ -37,3 +37,7 @@ This example is more complicated and interesting. Every player will **monitor a 
 > [!CAUTION]
 > In order to have a **relevant game**, you should be **3 players or more** (no more than **5**). When a **player connects**, he has to wait to be **added** to the simulation **before setting his name, strategy or attack range**.
 
+# Gama template unity
+
+If you want to create a VR game, you can see a good template that shows how you can create this.
+You will find this project here: [simple.template.unity](https://github.com/project-SIMPLE/simple.template.unity)
