@@ -20,6 +20,11 @@
 # Message reception
 
 When the player is **connected**, it would receive **2 types** of messages:
+- Json State
+- Json Settings
+
+In this part, I will explain you what are these messages.
+
 ## Json State
 
 It is a **JSON** about the **state of the player** for the middleware. It has the following form: 
