@@ -18,7 +18,7 @@ If you want to create you own game, you would have to handle these two parts.
 
 This code contains 2 files:
 - ```simple_example.html```, in ```views/player/simple_example.html```, that contains the player side of the game.
-- ```simple_example.gmal```, in ```models/simple_example.gaml```, that contains the GAML file (Gama side) of the project
+- ```simple_example.gaml```, in ```models/simple_example.gaml```, that contains the GAML file (Gama side) of the project
 
 The principle is simple: when **launching and adding** to the simulation a player, it **creates a dot** that displace on the map. On the player side, you will see **the dot displacing**.
 
@@ -28,7 +28,7 @@ This code contains 4 files:
 - ```runny_run_run.html```, in ```views/player/simple_example.html```, that contains the html player side of the game.
 - ```runny_run_run.js```, in ```views/player/simple_example.js```, that contains the js player side of the game.
 - ```runny_run_run.css```, in ```views/player/simple_example.css```, that contains the css player side of the game.
-- ```simple_example.gmal```, in ```models/simple_example.gaml```, that contains the GAML file (Gama side) of the project
+- ```simple_example.gaml```, in ```models/simple_example.gaml```, that contains the GAML file (Gama side) of the project
 
 This example is more complicated and interesting. Every player will **monitor a group of soldier** of the game Runny Run Run. Every player will have to **choose the strategy** and the **attack rate** of their soldiers. 
 - The **startegy** is the **method taken** to **calculate the direction** of every soldiers of the group of the player.
