@@ -44,8 +44,8 @@ This JSON contains **information** needed by the player **to interact with the s
 The format of the JSON is the following:
 ```
   {
-  type: 'json_simulation'
-  contents: your_content,
+     type: 'json_simulation'
+     contents: your_content,
   }
 ```
 The content received depends on the **GAML model**.
