@@ -6,6 +6,7 @@
 * [Gama side][gamaside]
 * [Global overview][globaloverview]
 * [Examples][examples]
+* [Documents & Materials][documentsmaterials]
 
 [home]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki
 [launching]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Launching
@@ -14,3 +15,4 @@
 [gamaside]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Gama-side
 [globaloverview]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Global-overview
 [examples]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Examples
+[documentsmaterials]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Documents-&-Materials
