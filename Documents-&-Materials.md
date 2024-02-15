@@ -1,0 +1,1 @@
+- You can get the **slides** via this link: [Gama_Server_Middleware.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14291168/Gama_Server_Middleware.pdf)
