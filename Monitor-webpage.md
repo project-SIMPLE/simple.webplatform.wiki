@@ -24,7 +24,7 @@ To change the **GAML file** to be **loaded** for simulation, go to the Settings 
    - **Green** means he's connected and in the simulation. The player can therefore play freely.
 
 > [!NOTE]  
-> To understand how to connect players to the **middleware**, please visit the **'Create your own gam'** page.
+> To understand how to connect players to the **middleware**, please visit the **'Create your own game'** page.
 
 # Settings page
 
