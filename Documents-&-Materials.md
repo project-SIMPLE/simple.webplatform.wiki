@@ -1,10 +1,13 @@
 # Slides of presentation
+In the link below, you will find slides of presentation of Gama Server Middleware, the slides are very simple and requires taht the speakers understood the concept before presentation.
 
-Get the slides: [Gama_Server_Middleware.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14291168/Gama_Server_Middleware.pdf)
+Get the **slides**: [Gama_Server_Middleware.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14291168/Gama_Server_Middleware.pdf)
 
 ![image](https://github.com/project-SIMPLE/GamaServerMiddleware/assets/104212258/8a640d79-946b-4ecd-ba67-dac2e9cf19d9)
 
 # Performance analysis
 
-Get the document here: [Performance analysis of Gama Server Middleware.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14343159/Performance.analysis.of.Gama.Server.Middleware.pdf)
+In the link below, you will find a document that analyses the performance of Gama Server Middleware. The points analysed was: the data flow according to the length of the messages and according to the number of message sent per second. I used js and python programs to test the middleware. You can get these programs in the directory clients/ of the project. Unfortunately, you won't find any documentation on it.
+
+Get the **document** here: [Performance analysis of Gama Server Middleware.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14343159/Performance.analysis.of.Gama.Server.Middleware.pdf)
 
