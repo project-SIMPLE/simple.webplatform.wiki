@@ -11,3 +11,11 @@ In the link below, you will find a document that analyses the performance of Gam
 
 Get the **document** here: [Performance analysis of Gama Server Middleware.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14343159/Performance.analysis.of.Gama.Server.Middleware.pdf)
 
+# Other docs
+
+In the links below, you will find:
+- A preliminary analysis of GAMA couplings with VR Headsets: [GAMA Couplings.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14343943/GAMA.Couplings.pdf)
+- An old documentation of Gama Server Middleware: [VR Headset Connection - Gama Platform Centralized Approach.pdf](https://github.com/project-SIMPLE/GamaServerMiddleware/files/14343949/VR.Headset.Connection.-.Gama.Platform.Centralized.Approach.pdf)
+
+
+
