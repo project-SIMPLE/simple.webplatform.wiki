@@ -37,4 +37,10 @@ You will also need to load Gama Server:
 
 **You can start Gama before or after the middleware**
 
+# Launching an experiment
+
+Before going further, you have tu understand how the launching simulation process works. This flowchart shows you the steps in order to launch a simulation in Gama Server using Gama Server Middleware. To get more information about the buttons of the monitor see the [monitor webpage section](https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Monitor-Webpage)
+
+![Launching simulation Flowchart](https://github.com/project-SIMPLE/GamaServerMiddleware/assets/104212258/e7e61e98-b5a2-4cfc-868b-1550c242830a)
+
 
