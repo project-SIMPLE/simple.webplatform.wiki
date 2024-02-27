@@ -13,7 +13,7 @@
 
   ```set_heartbeat``` would be ```true``` if you **cannot handle disconnections** by setting a heartbeat in the connection. In that case, the middleware will send you ```{"type":"ping"}``` message **every 5 seconds**, and you will have to **respond** ```{"type":"pong"}```. If you don't do that, the connection will be **cancelled**.
 
-  Example of connection message: ```{"type":"connection", "id":"player1", "set_heartbeat":"true"}```
+  Example of connection message: ```{"type":"connection", "id":"player1", "set_heartbeat":true}```
 
 
 > [!TIP]
