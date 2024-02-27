@@ -7,13 +7,11 @@
 - First, the player **connects** via websocket to the **player_ws_port address**.
 - In order to **authenticate**, he must send a **websocket message** of the form:
   ```
-  {type:"connection", id:your_id [String], set_heartbeat: [bool]}
+  {"type":"connection", "id":your_id [String], "set_heartbeat": [bool]}
   ```
   ```your_id``` contains the **id** of the player. You can choose every string you want. I advise the use of **UUID**.
 
-  ```set_heartbeat``` would be ```true``` if you **cannot handle disconnections** by setting a heartbeat in the connection.
-
-  In that case, the middleware will send you ```{type:ping}``` message **every 5 seconds**, and you will have to **respond** ```{type:pong}```. If you don't do that, the connection will be **cancelled**.
+  ```set_heartbeat``` would be ```true``` if you **cannot handle disconnections** by setting a heartbeat in the connection. In that case, the middleware will send you ```{"type":"ping"}``` message **every 5 seconds**, and you will have to **respond** ```{"type":"pong"}```. If you don't do that, the connection will be **cancelled**.
 
 > [!TIP]
 > Enable **heartbeat** when you cannot handle correctly disconnections of the player
@@ -22,7 +20,7 @@
 
 - To **disconnect properly** the player. You can send:
   ```
-  {type: "disconnect_properly"}
+  {"type": "disconnect_properly"}
   ```
   this message would **allow** the **middleware** to **remove** that player from **the simulation** if he's already in the simulation.
 # Message reception
@@ -38,11 +36,11 @@ In this part, I will explain you what are these messages.
 It is a **JSON** about the **state of the player** for the middleware. It has the following form: 
 ```
 {
-   type: "json_state"
-   connected: [Bool]
-   date_connection: [String]
-   id_player: [String]
-   in_game: [Bool]
+   "type": "json_state"
+   "connected": [Bool]
+   "date_connection": [String]
+   "id_player": [String]
+   "in_game": [Bool]
 }
 ```
 
@@ -57,8 +55,8 @@ This JSON contains **information** needed by the player **to interact with the s
 The format of the JSON is the following:
 ```
   {
-     type: 'json_simulation'
-     contents: your_content,
+     "type": "json_simulation"
+     "contents": your_content,
   }
 ```
 The content received depends on the **GAML model**.
@@ -74,8 +72,8 @@ Apart from the connection and disconnection messages, the player can send **two 
 Gama Sever allows clients to **send GAML expression** that can be **compiled and executed**. You can use this tool to send actions or informations to the **experiment**. You will have to follow this protocol:
 ```
 {
-   type : "expression", 
-   expr : your_expression [String]
+   "type" : "expression", 
+   "expr" : your_expression [String]
 }
 ```
 
@@ -90,10 +88,10 @@ A new feature is **'Ask'** Command. This avoids compilation of expression, that 
 
 ```
 {
-   type: "ask",
-   action: action_to_execute [String],
-   agent: target_agent [String],
-   args: arguments_of_action [JSON]
+   "type": "ask",
+   "action": action_to_execute [String],
+   "agent": target_agent [String],
+   "args": arguments_of_action [JSON]
 }
 ```
 
