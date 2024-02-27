@@ -29,11 +29,14 @@ This execution also open a webpage [localhost:app_port/monitor](http:localhost:8
 # Launching Gama Server
 
 You will also need to load Gama Server:
-- If you have a recent version of Gama wich includes Gama Server GUI (GAMA 1.9.4+), you only need to launch GAMA
+- If you have a recent version of Gama wich includes Gama Server GUI (GAMA 1.9.4+), **you only need to launch GAMA.**
 - If you have an older version of GAMA, you will need to launch Gama Server. For more information see this [documentation](https://gama-platform.org/wiki/HeadlessServer).
 
 > [!NOTE]
 > To install Gama Server, go to [Gama Platform](https://gama-platform.org/download)
+
+> [!WARNING]
+> You must have **Gama 1.9.3+ version** if you want to run Gama Server easily by just launching Gama
 
 **You can start Gama before or after the middleware**
 
