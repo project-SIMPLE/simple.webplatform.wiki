@@ -17,6 +17,8 @@ There are two comonents to launch: Gama Server and Gama Server Middleware
 
    - If you're using **MacOS**: run ``start.sh``, located in the project root directory.
 
+   - If you're using **Linux**, for now the middleware **doesn't work**. Developers are working on this issue. 
+
 This execution also open a webpage [localhost:app_port/monitor](http:localhost:8000/monitor). If there is no display, please refresh this page. ```app_port``` is by default **8000**.
 
 > [!CAUTION]
