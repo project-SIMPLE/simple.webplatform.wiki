@@ -24,7 +24,7 @@ This execution also open a webpage [localhost:app_port/monitor](http:localhost:8
 
 
 > [!TIP]
-> In general, I suggest you take a look at **```settings.json```** to understand the **global variables** used by the middleware.
+> In general, I suggest you take a look at **```settings.json```** to understand the **global variables** used by the middleware. To check the version of Gama, go to Support > About Gama.
 
 # Launching Gama Server
 
