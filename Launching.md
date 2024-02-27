@@ -29,7 +29,7 @@ This execution also open a webpage [localhost:app_port/monitor](http:localhost:8
 # Launching Gama Server
 
 You will also need to load Gama Server:
-- If you have a recent version of Gama wich includes Gama Server GUI (GAMA 1.9.4+), **you only need to launch GAMA.**
+- If you have a recent version of Gama wich includes Gama Server GUI (GAMA 1.9.3+), **you only need to launch GAMA.**
 - If you have an older version of GAMA, you will need to launch Gama Server. For more information see this [documentation](https://gama-platform.org/wiki/HeadlessServer).
 
 > [!NOTE]
