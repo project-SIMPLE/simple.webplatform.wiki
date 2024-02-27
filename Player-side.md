@@ -1,3 +1,6 @@
+> [!TIP]
+> If you want to **try protocol messages** to understand how the middleware works, I suggest you the use of an **online websocket client** such as [Websocketking](https://websocketking.com/)
+
 # Player connection protocol
 
 **The player's connection protocol** is as follows. 
