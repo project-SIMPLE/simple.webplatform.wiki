@@ -24,7 +24,7 @@ This execution also open a webpage [localhost:app_port/monitor](http:localhost:8
 
 
 > [!TIP]
-> In general, I suggest you take a look at **```settings.json```** to understand the **global variables** used by the middleware. To check the version of Gama, go to Support > About Gama.
+> In general, I suggest you take a look at **```settings.json```** to understand the **global variables** used by the middleware. 
 
 # Launching Gama Server
 
@@ -36,7 +36,7 @@ You will also need to load Gama Server:
 > To install Gama Server, go to [Gama Platform](https://gama-platform.org/download)
 
 > [!WARNING]
-> You must have **Gama 1.9.3+ version** if you want to run Gama Server easily by just launching Gama
+> You must have **Gama 1.9.3+ version** if you want to run Gama Server easily by just launching Gama. To **check the version of Gama**, go to Support > About Gama.
 
 **You can start Gama before or after the middleware**
 
