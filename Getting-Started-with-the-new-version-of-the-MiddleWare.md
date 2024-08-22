@@ -2,7 +2,7 @@
 
 * Install latest version of NodeJS :https://nodejs.org/en
 * Clone the repository
-* Open the project into a terminal then enter thos command lines : 
+* Open the project into a terminal then enter those command lines : 
    * npm install   
    * npm start  
 * Open on browser the link showed in the terminal 
