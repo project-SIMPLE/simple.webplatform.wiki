@@ -3,8 +3,8 @@
 * Install latest version of NodeJS :https://nodejs.org/en
 * Clone the repository
 * Open the project into a terminal then enter thos command lines : 
-      - npm install   
-      - npm start  
+      > npm install   
+      > npm start  
   Then open the link showed in the terminal to launch the middleware 
 * Launch Gama 
 * Back on the MiddleWare application : 
