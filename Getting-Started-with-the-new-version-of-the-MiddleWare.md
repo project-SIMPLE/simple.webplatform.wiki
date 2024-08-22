@@ -9,6 +9,7 @@ https://gama-platform.org/download
 * Open the project into a terminal then enter those command lines : 
    * npm install
    * npm start
+* In folder project : rename navigation/navigation.tsx to Navigation/Navigation.tsx
 * Open on browser the link showed in the terminal 
 * Click on a simulation card 
 * On the MiddleWare application : 
