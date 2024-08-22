@@ -9,6 +9,7 @@
 * [Global overview][globaloverview]
 * [Examples][examples]
 * [Documents & Materials][documentsmaterials]
+* [Getting Started new middleware][GettingStartedNewMiddleWare]
 
 [home]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki
 [launching]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Launching
@@ -18,6 +19,7 @@
 [globaloverview]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Global-overview
 [examples]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Examples
 [documentsmaterials]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Documents-&-Materials
+[GettingStartedNewMiddleWare]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Getting-Started-with-the-new-version-of-the-MiddleWare
 
 # Introduction to Gama & Gama Server
 
