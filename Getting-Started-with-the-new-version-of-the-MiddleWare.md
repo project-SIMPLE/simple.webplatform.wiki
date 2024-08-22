@@ -11,9 +11,9 @@ https://gama-platform.org/download
    * npm start
 * In folder project : rename navigation/navigation.tsx to Navigation/Navigation.tsx
 * Open on browser the link showed in the terminal 
-* Click on a simulation card 
-* On the MiddleWare application : 
-  * click on those differents buttons to : Start, Pause or End the simulation 
+* Click two times on a simulation card 
+* Click on button Try connection to connect to Gama (if it there)
+* Click on those differents buttons to : Start, Pause or End the simulation 
 
 ##  Launch Unity 
   * Open with Unity, the "Unity Template" folder from the simple.toolchain project: https://github.com/project-SIMPLE/simple.toolchain
