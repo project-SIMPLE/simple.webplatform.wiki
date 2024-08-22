@@ -1,29 +1,22 @@
 # Getting Started with the new version of the MiddleWare 
 
-## 1. Install latest version of NodeJS 
-      https://nodejs.org/en
-
-## 2. Clone the repository
-
-## 3. Open the project into a terminal 
-
-## 4. Enter those two command lines: 
-      npm install   
-      npm start  
-      open the link showed in the terminal to launch the middleware 
-
-## 5. Launch Gama 
-    
-## 6. Back on the middleWare
-      - click on Start button to start the simulation on gama 
+* Install latest version of NodeJS :https://nodejs.org/en
+* Clone the repository
+* Open the project into a terminal then enter thos command lines : 
+      - npm install   
+      - npm start  
+  Then open the link showed in the terminal to launch the middleware 
+* Launch Gama 
+* Back on the MiddleWare application : 
+      - click on Start button to start the simulation on Gama 
       - pause & end button 
 ![image](https://github.com/user-attachments/assets/6bf74cfe-d00d-47f2-9c6c-30f643ac05b9)
 ![image](https://github.com/user-attachments/assets/ae0fa246-1add-4855-bb30-3e9563844194)
 
-## 7. Launch Unity 
-    - Open a new project on Unity from this project from this : https://github.com/project-SIMPLE/simple.toolchain
+* Launch Unity 
+    > Open a new project on Unity from this project from this : https://github.com/project-SIMPLE/simple.toolchain
 ![image](https://github.com/user-attachments/assets/6e257fec-7359-4810-b233-8e10df65b00d)
-    - On the /ManagersSolo/Connection Manager file put in 
+    > On the /ManagersSolo/Connection Manager file put in 
                 default IP : localhost
                 default port : 8080
 ![image](https://github.com/user-attachments/assets/b3345bdd-3df6-4e52-8eac-a795ebf4dcba)
