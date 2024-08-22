@@ -10,6 +10,7 @@ https://gama-platform.org/download
    * npm install
    * npm start
 * Open on browser the link showed in the terminal 
+* Click on a simulation card 
 * On the MiddleWare application : 
   * click on those differents buttons to : Start, Pause or End the simulation 
 
