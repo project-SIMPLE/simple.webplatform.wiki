@@ -10,7 +10,7 @@ https://gama-platform.org/download
    * npm install
    * npm start
 * Open on browser the link showed in the terminal 
-* (there will be an error, to resolve it) : In project folder : rename src/components/navigation/navigation.tsx to src/components/Navigation/Navigation.tsx 
+* (there will be an error, to resolve it) : Open the project folder, or file explorer and rename src/components/navigation/navigation.tsx to src/components/Navigation/Navigation.tsx 
 * Click on a simulation card 
 * Click on button Try connection to connect to Gama (if gama still not launch ) 
 * Click on start button to launch the simulation then Pause or End button the simulation 
