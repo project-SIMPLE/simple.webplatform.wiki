@@ -11,9 +11,10 @@ https://gama-platform.org/download
    * npm start
 * Open on browser the link showed in the terminal 
 * (there will be an error, to resolve it) : Open the project folder, or file explorer and rename src/components/navigation/navigation.tsx to src/components/Navigation/Navigation.tsx 
-* Click on a simulation card 
+* Back on the app, Click on a simulation card 
 * Click on button Try connection to connect to Gama (if gama still not launch ) 
-* Click on start button to launch the simulation then Pause or End button the simulation 
+* Click on start button to launch the simulation, you will see on gama charging the experience 
+* Possibility after to Click on Pause or End button 
 
 ##  Launch Unity 
   * Open with Unity, the "Unity Template" folder from the simple.toolchain project: 
@@ -23,7 +24,7 @@ https://gama-platform.org/download
                 default IP : localhost
                 default port : 8080
 ![image](https://github.com/user-attachments/assets/b3345bdd-3df6-4e52-8eac-a795ebf4dcba)
-  * Then select  the scene by clicking on it from this path : Assets/Scenes/Single Player Game   
+  * Then select the scene by clicking on it from this path on unity : Assets/Scenes/Single Player Game/ Main Scene   
 ![image](https://github.com/user-attachments/assets/1e5f1f3f-ce8a-4910-8479-f7dca1dd9bcc)
   * launch it by clicking on the play button at the top of the Unity Window : 
 ![image](https://github.com/user-attachments/assets/ce45a2b6-60bb-4324-a9a7-5036cc33b5be)
