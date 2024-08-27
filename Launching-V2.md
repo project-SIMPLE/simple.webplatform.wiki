@@ -1,0 +1,54 @@
+# Installation requirements: node.js
+- **First and foremost,** Gama Server Middleware based on **Node.js** technology. It is imperative to install the latter via this link: [https://nodejs.org/](https://nodejs.org/). 
+
+> [!TIP]
+> After installation, if the ```node``` command is not recognized in **your environment variables**, please run the commands below in the **node.js console**.
+
+This step only needs to be carried out once during the first installation. After this step, you can **launch the Middleware.**
+
+# Launching Gama Server Middleware
+
+- **To start the middleware:**
+
+   - launch command "npm install", in the project root directory.
+
+   - launch command "npm start", to launch the project.
+
+This execute in the terminal differents http links. Each will redirect to the application, by default open this one: http://localhost:5173/. 
+
+> [!CAUTION]
+> When the middleware is launched, it opens several **internet ports**. If these ports are **already occupied** by another program, you'll see this in the console. To remedy this problem, you need to **change the ports** used in ```.env```, and in particular change the problematic port.
+
+> [!TIP] 
+> In general, I suggest you take a look at **```.env```** to understand the **global variables** used by the middleware. 
+
+> [!TIP]
+> If you want to launch the application on a tablet, first make sure that the tablet and the laptop is connected to the same network. Then on your mobile, enter one of the link showed in the terminal except the "http://localhost:5173/".
+
+# Launching Gama Server
+
+You will also need to load Gama Server:
+- If you have a recent version of Gama wich includes Gama Server GUI (GAMA 1.9.3+), **you only need to launch GAMA.**
+- If you have an older version of GAMA, you will need to launch Gama Server. For more information see this [documentation](https://gama-platform.org/wiki/HeadlessServer).
+
+> [!NOTE]
+> To install Gama Server, go to [Gama Platform](https://gama-platform.org/download)
+
+> [!WARNING]
+> You must have **Gama 1.9.3+ version** if you want to run Gama Server easily by just launching Gama. To **check the version of Gama**, go to Support > About Gama.
+
+**You can start Gama before or after the middleware**
+
+# Launching an experiment
+
+To launch an expirement, first put on the "learning-packages" your folder experiment including an settings.json file.
+According to this example image of settings.json file, this file should looks like this. Just modify the name, the path, the splashscreen, model_file_path of your experiment:
+
+![image](https://github.com/user-attachments/assets/0fa3c7ad-45d1-4c4e-852f-e2c218808cbe)
+
+> [!TIP]
+> The file path of the model should be relative to the folder you just add to the learning-packages folder. 
+
+**The middleware now, detected a new simulation and display it on the main page**
+
+
