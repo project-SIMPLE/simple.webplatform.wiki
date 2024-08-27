@@ -3,6 +3,7 @@
 # Table of contents
 * [Home][home]
 * [Launching][launching]
+* [Launching V2][launchingV2]
 * [Monitor webpage][monitorwebpage]
 * [Player side][playerside]
 * [Gama side][gamaside]
@@ -13,6 +14,7 @@
 
 [home]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki
 [launching]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Launching
+[launchingV2]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Launching-V2
 [monitorwebpage]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Monitor-webpage
 [playerside]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Player-side
 [gamaside]: https://github.com/project-SIMPLE/GamaServerMiddleware/wiki/Gama-side
