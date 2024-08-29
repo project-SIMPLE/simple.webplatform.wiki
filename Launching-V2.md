@@ -48,7 +48,7 @@ model_file_path of your experiment:
 > [!TIP]
 > The file path of the splashscreen must follow this template :  "learning-packages/yourDemo/splashscreen/yourdemoSplashscreen.png" . 
 
-![image](https://github.com/user-attachments/assets/3ac3f2d9-6230-44c2-b192-76d75371232c)
+![image](https://github.com/user-attachments/assets/4b66b6d6-9929-49c1-aea1-ed11ba3385e2)
 
 **The middleware now, detected a new simulation and display it on the main page**
 
