@@ -41,12 +41,12 @@ You will also need to load Gama Server:
 
 # Launching an experiment
 
-To launch an expirement, first put on the "learning-packages" your folder experiment including an settings.json file.
-According to this example image of settings.json file, this file should looks like this. Just modify the name, the path, the splashscreen, 
+To launch an expirement, first put on the "learning-packages" your folder experiment including an settings.json file and an image for your simulation which will be display on the main page.
+According to this example image of settings.json file, this file should looks like this. Just modify the name, the path, the splashscreenPath, 
 model_file_path of your experiment:
 
 > [!TIP]
-> The file path of the splashscreen must be added in the public/splaschreen folder of the project . 
+> The file path of the splashscreen must follow this template :  "learning-packages/yourDemo/splashscreen/yourdemoSplashscreen.png" . 
 
 ![image](https://github.com/user-attachments/assets/76c45540-bbdf-479b-9da8-4ef2e3ca63f9)
 
