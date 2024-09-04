@@ -1,5 +1,5 @@
 # Installation requirements: node.js
-- **First and foremost,** Gama Server Middleware based on **Node.js** technology using version 22. It is imperative to install the latter via this link: [https://nodejs.org/](https://nodejs.org/). 
+- **First and foremost,** Gama Server Middleware based on **Node.js** 22th version. It is imperative to install the latter via this link: [https://nodejs.org/](https://nodejs.org/). 
 
 > [!TIP]
 > After installation, if the ```node``` command is not recognized in **your environment variables**, please run the commands below in the **node.js console**.
