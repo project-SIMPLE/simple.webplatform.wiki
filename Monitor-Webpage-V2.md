@@ -14,22 +14,19 @@ The **monitor webpage** has 2 main pages:
 This page is our current main page and is divided into **four** sections: the **Select simulation section**, the **HeadSet connected section**, the **Launch Selected Simulation section**, the **Get Simulations Informations section**.
   
 - In the **Select simulation section**, it displays all the simulations in the form of cards identified by his splashscreen image. By clicking on it, 
-    you access to the simulation Manager page to the specific simulation.
-- In the **HeadSet connected section**, it shows the differents headsets connected to the middleware with his id, status; green if its connected, grey 
-  when it is in waiting for the connection, 2 buttons; one for deleting the headset and to restart it
-- In the **Launch Selected Simulation section**, it will be possible to launch a simuluation from a path that we will enter in the form.
+    you access to the simulation Manager page for that simulation.
+- In the **Launch Selected Simulation section**, it will be possible to launch a simulation from a path that we will enter in the input.
 - In the **Get Simulations Informations section**, there is a button which will display in the console browser the list of the simulation detected by 
     the app. It will mainly be used for debug. 
+- In the **HeadSet connected section** (section only display if a headset is connected), it shows the differents headsets connected to the middleware with his id and status; green if its connected, grey when it is in waiting for the connection. There are also 2 buttons; one for deleting the headset and to restart it (not yet implemented). 
 
 # Simulation Manager page 
 
-This page contains all the informtion and actions the launched simulation. In fact we can see :
+This page contains all the informations and actions for monitoring the simulation. In fact we can see :
 
 - the connection state toward Gama 
-   - if not created, it will display "Try Connection" a grey button, click on it to connect Gama to the Middleware
-- the simulation state 
-- button for launch, pause, resume the simulation 
-- button for ending the simulation 
+   - if not connected, it will display a grey button with this text "Try Connection" , click on it to connect Gama to the Middleware
+- button for launch, pause, resume, ending the simulation 
 - The **HeadSet connected section**, it shows the differents headsets connected to the middleware with his id, status; green if its connected, grey 
   when it is in waiting for the connection, 2 buttons; one for deleting the headset and to restart it
 
