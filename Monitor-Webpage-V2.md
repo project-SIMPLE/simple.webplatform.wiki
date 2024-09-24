@@ -11,14 +11,13 @@ The **monitor webpage** has 2 main pages:
 
 # Selector Simulation page 
 
-This page is our current main page and is divided into **four** sections: the **Select simulation section**, the **HeadSet connected section**, the **Launch Selected Simulation section**, the **Get Simulations Informations section**.
+This page is our current main page and is divided into **four** sections: 
   
-- In the **Select simulation section**, it displays all the simulations in the form of cards identified by his splashscreen image. By clicking on it, 
-    you access to the simulation Manager page for that simulation.
-- In the **Launch Selected Simulation section**, it will be possible to launch a simulation from a path that we will enter in the input.
-- In the **Get Simulations Informations section**, there is a button which will display in the console browser the list of the simulation detected by 
-    the app. It will mainly be used for debug. 
-- In the **HeadSet connected section** (section only display if a headset is connected), it shows the differents headsets connected to the middleware with his id and status; green if its connected, grey when it is in waiting for the connection. There are also 2 buttons; one for deleting the headset and to restart it (not yet implemented). 
+- The **Select simulation section**: displays all the simulations in the form of cards identified by a splashscreen image. By clicking on it, you access to the simulation Manager page for that simulation.
+- The **Launch Selected Simulation section**: launch a simulation from a path that will be enter in the input.
+- The **Get Simulations Informations section** (mainly be used for debug): related to a button which will display in the console browser the list of the simulation detected by 
+    the app. 
+- The **HeadSet connected section** (section only display if a headset is connected): shows the different headsets connected to the middleware with their id and status; green if its connected, grey when it is in waiting for the connection. There are also 2 buttons; one for deleting the headset, the other to restart it (not yet implemented). 
 
 # Simulation Manager page 
 
