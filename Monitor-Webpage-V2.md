@@ -25,7 +25,7 @@ This page contains all the informations and actions for monitoring the simulatio
 
 - the connection state toward Gama 
    - if not connected, it will display a grey button with this text "Try Connection" , click on it to connect Gama to the Middleware
-- button for launch, pause, resume, ending the simulation 
+- buttons for launch, pause, resume, ending the simulation 
 - The **HeadSet connected section**, it shows the differents headsets connected to the middleware with his id, status; green if its connected, grey 
   when it is in waiting for the connection, 2 buttons; one for deleting the headset and to restart it
 
