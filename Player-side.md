@@ -1,11 +1,11 @@
 > [!TIP]
-> If you want to **try protocol messages** to understand how the middleware works, I suggest you the use of an **online websocket client** such as [Websocketking](https://websocketking.com/)
+> If you want to **try protocol messages** to understand how the middleware works, please use of an **online websocket client** such as [Websocketking](https://websocketking.com/)
 
 # Player connection protocol
 
 **The player's connection protocol** is as follows. 
 - First, the player **connects** via websocket to the **player_ws_port address**.
-- In order to **authenticate**, he must send a **websocket message** of the form:
+- In order to **authentificate**, he must send a **websocket message** of the form:
   ```
   {"type":"connection", "id":your_id [String], "set_heartbeat": [bool]}
   ```
