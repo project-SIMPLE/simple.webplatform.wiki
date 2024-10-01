@@ -51,4 +51,12 @@ Here is an example of settings.json file for you to create your own settings.jso
 
 **The middleware now, detected a new simulation and display it on the main page**
 
+# Configuration on Unity 
 
+On Unity change the default IP by putting the one from your wifi 
+Put on the case "Use Middleware DM "
+Then Ctrl+S
+
+# Language choosing
+
+On the main page you can choose the language you want : English, French, Vietnamese, Thai
