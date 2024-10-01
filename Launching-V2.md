@@ -50,7 +50,7 @@ Here is an example of settings.json file for you to create your own settings.jso
 > [!TIP]
 > The file path of the splashscreen must follow this template :  "learning-packages/yourDemo/splashscreen/yourdemoSplashscreen.png" . 
 
-![image](https://github.com/user-attachments/assets/5d977d2f-d246-450c-9d2f-4696bf52fa84)
+![image](https://github.com/user-attachments/assets/b1c9b072-0897-4158-addf-4bc9a63e4e7f)
 
 **The middleware now, detected a new simulation and display it on the main page**
 
