@@ -44,6 +44,7 @@ You will also need to load Gama Server:
 To launch an experiment, first put on the "learning-packages" folder,  your project including an settings.json file. 
 Add an image for your simulation (splashscreen) which will be display on the main page. The image path will be add in the settings.json file. 
 Add also the minimal players or maximal players in the json will allow to start or not the simulation. 
+And the "selected_monitoring" attribut choose between "gama_screen" & "shared_screen" for now 
 Here is an example of settings.json file for you to create your own settings.json. The name attribut will be display also on the page :
 
 > [!TIP]
