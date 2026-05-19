@@ -1,5 +1,5 @@
 # Menu
-* [Home][home]
+* [Home (Old)][home (old)]
 * [Launching][launching]
 * [LaunchingV2][launchingV2]
 * [Monitor webpage][monitorwebpage]
